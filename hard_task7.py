@@ -6,7 +6,7 @@ from sqlalchemy.orm import declarative_base, sessionmaker, Session
 
 # Подключение к базе данных SQLite
 engine = create_engine(
-    "sqlite:///./my.db",
+    "sqlite:///./api.db",
     connect_args={"check_same_thread": False}
 )
 
